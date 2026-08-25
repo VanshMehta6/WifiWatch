@@ -54,7 +54,7 @@ It detects outages, logs their duration, measures latency, distinguishes between
 
 1. **Clone the repository**  
    ```bash
-   git clone https://github.com/yourusername/WiFiWatch.git
+   git clone https://github.com/VanshMehta6/WifiWatch.git
    cd WiFiWatch
    ```
 
@@ -183,7 +183,7 @@ Contributions are welcome! Please open an issue or submit a pull request for any
 
 ## 💬 Support
 
-If you encounter any problems, please [open an issue](https://github.com/yourusername/WiFiWatch/issues).
+If you encounter any problems, please [open an issue](https://github.com/VanshMehta6/WifiWatch/issues).
 
 ---
 
