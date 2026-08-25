@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Virtual Environment
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Database
+*.db
+*.sqlite
+
+# Configuration files (may contain local paths)
+config.json
+*.log
+
+# Compiled files
+*.pyc
+*.pyd
+
+# OS files
+Thumbs.db
+.DS_Store
